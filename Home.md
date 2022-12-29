@@ -1,0 +1,4 @@
+Welcome to the Youtuber-Jayda-Wayda-s-Biography wiki!
+Jayda Wayda,who is now 23 years old, was born in Savannah, Georgia, in the U.S.A on September 25, 1997. Jayda Wayda is her stage name, but her real name is Jayda Cheaves. Jayda Wayda is a well-known businesswoman, social media influencer, and Youtuber who is best recognised for her travel and makeup-related videos on the platform. She is quite popular in her love life also. In 2016, Jayda and Lil baby started their relationship which attracted quite an audience and made them more popular.
+For more information about Jayda Wayda, click the link:
+[https://www.thenewsmention.com/all-about-jayda-wayda-a...](https://www.thenewsmention.com/all-about-jayda-wayda-a-young-mother-entrepreneur-youtuber/?fbclid=IwAR0EUPI6Vw0PyL3oZiz0C5veSNXD2XufK3cM7jQ1jyelohoMJeKt0Yi7zyI)
